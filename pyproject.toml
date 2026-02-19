@@ -1,0 +1,23 @@
+[project]
+name = "camsubway"
+version = "0.1.0"
+description = "Camera-controlled Subway Surfers using body pose detection"
+authors = [
+    {name = "dev"}
+]
+readme = "README.md"
+requires-python = "^3.12"
+dependencies = [
+    "opencv-python (>=4.13.0.92,<5.0.0.0)",
+    "mediapipe (>=0.10.32,<0.11.0)",
+    "pyautogui (>=0.9.54,<0.10.0)",
+    "numpy (>=2.4.2,<3.0.0)"
+]
+
+
+[project.scripts]
+camsubway = "camsubway.main:run"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
